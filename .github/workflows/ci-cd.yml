@@ -101,7 +101,7 @@ jobs:
           password: ${{ secrets.SMTP_PASSWORD }}
           subject: "[SUCCESS] Student Registration deployed - ${{ github.sha }}"
           to: ${{ secrets.NOTIFY_EMAIL }}
-          from: ${{ secrets.SMTP_FROM }}
+          from: ${{ secrets.SMTP_USERNAME }}
           body: |
             Deployment succeeded.
 
@@ -122,7 +122,7 @@ jobs:
           password: ${{ secrets.SMTP_PASSWORD }}
           subject: "[FAILURE] Student Registration pipeline - ${{ github.sha }}"
           to: ${{ secrets.NOTIFY_EMAIL }}
-          from: ${{ secrets.SMTP_FROM }}
+          from: ${{ secrets.SMTP_USERNAME }}
           body: |
             The CI/CD pipeline failed. Deployment must be treated as unsuccessful.
 
