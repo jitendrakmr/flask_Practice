@@ -36,6 +36,7 @@ jobs:
       - name: Run pytest
         run: |
           echo "CURRENT_STAGE=test" >> "$GITHUB_ENV"
+          cd flask_Practice
           pytest -v
 
       - name: Configure AWS credentials (OIDC)
