@@ -1,18 +1,1 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Student Registration</title>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
-</head>
-<body class="container mt-5">
-    <h1 class="mb-4 text-center">Student Registration System</h1>
-
-    <div class="mb-3">
-        <a href="{{ url_for('index') }}" class="btn btn-primary">Home</a>
-        <a href="{{ url_for('add_student') }}" class="btn btn-success">Add Student</a>
-    </div>
-
-    {% block content %}{% endblock %}
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Student Registration</title><style>body{font-family:Arial,sans-serif;max-width:900px;margin:40px auto;padding:0 18px;color:#1f2937}a,button{color:#075985}table{border-collapse:collapse;width:100%;margin-top:20px}th,td{border:1px solid #ddd;padding:10px;text-align:left}input{display:block;padding:9px;width: min(100%,420px);margin:8px 0 16px}button{padding:9px 14px;cursor:pointer}</style></head><body><h1>Student Registration</h1><p><a href="{{ url_for('index') }}">Home</a> · <a href="{{ url_for('add_student') }}">Add Student</a></p>{% block content %}{% endblock %}</body></html>
